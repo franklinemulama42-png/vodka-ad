@@ -573,3 +573,88 @@ footer {
 .next-scene.scene-active .scene-description {
     transition-delay: 0.35s;
 }
+
+
+/* =====================================
+   CHROME VODKA - EFFECTS FIX
+===================================== */
+
+.product-stage {
+    overflow: visible !important;
+    isolation: isolate;
+}
+
+/* WATER SPLASH */
+
+.water-splash {
+    display: block !important;
+    position: absolute;
+    z-index: 8 !important;
+    bottom: 35px;
+    left: 50%;
+    width: 35px;
+    height: 35px;
+    border: 5px solid #ffffff;
+    border-radius: 50%;
+    opacity: 0;
+    animation: splashFix 1.8s ease-out 3.5s forwards !important;
+}
+
+@keyframes splashFix {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 0) scale(.2);
+    }
+
+    35% {
+        opacity: 1;
+        transform: translate(-50%, 0) scale(4);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(-50%, 0) scale(7);
+    }
+}
+
+/* FRUITS */
+
+.fruit {
+    display: block !important;
+    position: absolute;
+    z-index: 9 !important;
+    width: 48px;
+    height: 48px;
+    opacity: 0;
+    animation: fruitFix 1.2s ease-out 3.8s forwards !important;
+}
+
+.fruit-one {
+    background: radial-gradient(circle at 30% 30%, #a9dfff, #1264bd);
+    left: 15px;
+    bottom: 100px;
+}
+
+.fruit-two {
+    background: radial-gradient(circle at 30% 30%, #fff4a1, #e4a400);
+    right: 10px;
+    bottom: 140px;
+}
+
+.fruit-three {
+    background: radial-gradient(circle at 30% 30%, #ffb4c8, #a80043);
+    left: 55px;
+    top: 90px;
+}
+
+@keyframes fruitFix {
+    from {
+        opacity: 0;
+        transform: translateY(80px) scale(.2);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
