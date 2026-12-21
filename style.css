@@ -421,3 +421,23 @@ footer {
     }
 
 }
+
+
+/* CINEMATIC SCENE TRANSITION */
+
+.next-scene h2,
+.next-scene p {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+.next-scene.scene-active h2,
+.next-scene.scene-active p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.next-scene.scene-active .scene-description {
+    transition-delay: 0.35s;
+}
